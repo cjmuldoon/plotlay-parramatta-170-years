@@ -1,0 +1,22 @@
+170 years of one seat: Parramatta, and every contest since 1856. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  Built from Plotlay's election archive, which reads the published returns of the Australian Electoral Commission
+  (CC BY 4.0), the NSW Electoral Commission (CC BY 4.0), the Victorian Electoral Commission, the Electoral Commission of
+  Queensland, the Electoral Commission of South Australia, the Western Australian Electoral Commission, the Tasmanian
+  Electoral Commission, the Northern Territory Electoral Commission and Elections ACT; the parliaments of Australia and
+  of every state; the University of Western Australia's Australian Politics and Elections Database; newspapers of the
+  day digitised by the National Library of Australia (Trove); Dean Jaensch, History of South Australian Elections
+  1857-2006 (State Electoral Office of South Australia); and Wikipedia contributors (CC BY-SA 4.0). Each source and its
+  terms is listed in data/sources.csv.
+  Boundaries: Australian Bureau of Statistics, state electoral divisions (CC BY 2.5 AU, CC BY 4.0).
+  Because parts come from Wikipedia (CC BY-SA 4.0), the derived tables are shared under CC BY-SA 4.0 (LICENSE-DATA).
+  Please credit: "Australian electoral commissions and parliaments; UWA Australian Elections Database; Wikipedia
+  contributors (CC BY-SA 4.0); compiled by Plotlay (getplotlay.com)".
+
+VISUALS (visuals/)
+  Creative Commons Attribution-ShareAlike 4.0. Keep this credit with them: "Plotlay (getplotlay.com). Results: Australian
+  electoral commissions and parliaments; Wikipedia contributors. Base map: (c) OpenStreetMap contributors, ODbL, Protomaps."
+
+CODE (scripts/, *.ipynb)
+  MIT License (LICENSE).

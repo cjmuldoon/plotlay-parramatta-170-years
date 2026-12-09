@@ -1,0 +1,4 @@
+archive/
+.cache/
+.ipynb_checkpoints/
+__pycache__/
