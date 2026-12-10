@@ -1,7 +1,8 @@
 {
  "generals": 58,
- "exact": 10,
+ "exact": 17,
  "sets": [
+  "au-sed-1858",
   "au-sed-1986",
   "au-sed-1996",
   "au-sed-2006",
@@ -10,24 +11,24 @@
   "au-sed-2021",
   "au-sed-2025"
  ],
- "first_exact": "1988",
+ "first_exact": "1859",
  "counts": {
-  "exact": 10,
-  "nearest": 48,
+  "exact": 17,
+  "nearest": 41,
   "town": 0,
   "none": 0,
   "total": 58
  },
- "credit": "Based on ABS data: ASGC 1981 to 2006 Commonwealth and State Electoral Divisions, Australian Bureau of Statistics, © Commonwealth of Australia, CC BY 2.5 AU. Simplified, a few names corrected and converted by Plotlay.",
- "rows": 10,
+ "credit": "Drawn by Plotlay from the district schedules of the New South Wales Electoral Acts, over NSW Spatial Services watercourses and roads (portal.spatial.nsw.gov.au), CC BY 4.0.",
+ "rows": 17,
  "report": {
-  "matched": 7,
-  "table_keys": 7,
+  "matched": 8,
+  "table_keys": 8,
   "unmatched": 0,
   "loose": [],
   "unmatched_keys": [],
   "shapes_without_data": [],
   "shapes_without_count": 0,
-  "shapes": 7
+  "shapes": 8
  }
 }

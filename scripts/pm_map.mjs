@@ -1,8 +1,8 @@
-// The Parramatta example's map: the seat's boundaries at every NSW general election Plotlay holds them for (the 1988
-// election on: seven sets of lines), each coloured by the party that won it, stepped on the Map key's time slider.
-// Shapes from core/seatshape.js (addSeatShapes, the app's Historical seats): only exact matches, the boundaries in force
-// at that election; before 1988 the nearest set would be the 1986 lines, which is not the seat as it was, so the map
-// starts in 1988 and the page says so. Used by make_example.mjs (extend).
+// The Parramatta example's map: the seat's boundaries at every NSW general election Plotlay holds them for (1859 to
+// 1877 from the Electoral Act 1858, drawn by Plotlay; 1988 on, seven sets), each coloured by the party family that won
+// it, stepped on the Map key's time slider. Shapes from core/seatshape.js (addSeatShapes, the app's Historical seats):
+// only exact matches, the boundaries in force at that election; an election with no exact set is left off the map
+// rather than drawn inside lines from another year, and the page says which. Used by make_example.mjs (extend).
 import fs from 'node:fs';
 import path from 'node:path';
 import { makeIo } from './seatio.mjs';
