@@ -1,8 +1,10 @@
 {
  "generals": 58,
- "exact": 17,
+ "exact": 27,
  "sets": [
   "au-sed-1858",
+  "au-sed-1880",
+  "au-sed-1894",
   "au-sed-1986",
   "au-sed-1996",
   "au-sed-2006",
@@ -13,22 +15,22 @@
  ],
  "first_exact": "1859",
  "counts": {
-  "exact": 17,
-  "nearest": 41,
+  "exact": 27,
+  "nearest": 31,
   "town": 0,
   "none": 0,
   "total": 58
  },
  "credit": "Drawn by Plotlay from the district schedules of the New South Wales Electoral Acts, over NSW Spatial Services watercourses and roads (portal.spatial.nsw.gov.au), CC BY 4.0.",
- "rows": 17,
+ "rows": 27,
  "report": {
-  "matched": 8,
-  "table_keys": 8,
+  "matched": 10,
+  "table_keys": 10,
   "unmatched": 0,
   "loose": [],
   "unmatched_keys": [],
   "shapes_without_data": [],
   "shapes_without_count": 0,
-  "shapes": 8
+  "shapes": 10
  }
 }

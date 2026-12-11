@@ -39,8 +39,9 @@ Only the first label is read where a multi-member seat lists several (they are l
 3. `scripts/rankings.py` works out unbroken runs (broken when a seat misses a general election of its jurisdiction) and
    the closest and widest two-candidate results, each checked against the seat's own figures.
 4. The map draws Parramatta at each NSW general election whose boundaries Plotlay holds, from the boundaries in force
-   (Plotlay's Historical seats): 1859 to 1877, the district of the Electoral Act 1858 drawn by Plotlay from its schedule,
-   and 1988 on. The elections between are left off the map until their boundaries are held.
+   (Plotlay's Historical seats): 1859 to 1891, the town seat of the Electoral Acts 1858 and 1880, and 1894 to 1901, the
+   seat proclaimed under the 1893 Act, all drawn by Plotlay from the Acts' schedules and the proclamation; and 1988 on.
+   The elections between are left off the map until their boundaries are held.
 
 The scripts read Plotlay's election archive, one folder per jurisdiction (`fed`, `nsw`, `vic`, `qld`, `sa`, `wa`, `tas`,
 `nt`, `act`), each with `elections.csv.gz`, `seats.csv.gz`, `candidates/` and `sources.csv.gz`. Download them from
